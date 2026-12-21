@@ -1,0 +1,1506 @@
+{
+  "users": [
+    {
+      "id": "pat_ramesh",
+      "name": "Ramesh Patil",
+      "email": "patient@cardioguard.ai",
+      "passwordHash": "$2a$10$iBIqUgq.ibeoqzxqXeh3Nuq9IYOCPx1Oj6EZYOvYy2iv91uKVsA0C",
+      "role": "patient",
+      "preferredLanguage": "en",
+      "phone": "+91 98220 44101",
+      "village": "Baramati, Pune (Rural)",
+      "assistedMode": false,
+      "consentGiven": true,
+      "createdAt": "2026-12-21T10:39:20.035Z"
+    },
+    {
+      "id": "pat_sunita",
+      "name": "Sunita Deshmukh",
+      "email": "sunita@cardioguard.ai",
+      "passwordHash": "$2a$10$iBIqUgq.ibeoqzxqXeh3Nuq9IYOCPx1Oj6EZYOvYy2iv91uKVsA0C",
+      "role": "patient",
+      "preferredLanguage": "hi",
+      "phone": "+91 98220 44102",
+      "village": "Khed, Satara",
+      "assistedMode": true,
+      "consentGiven": true,
+      "createdAt": "2026-12-21T10:39:20.041Z"
+    },
+    {
+      "id": "pat_imran",
+      "name": "Imran Shaikh",
+      "email": "imran@cardioguard.ai",
+      "passwordHash": "$2a$10$iBIqUgq.ibeoqzxqXeh3Nuq9IYOCPx1Oj6EZYOvYy2iv91uKVsA0C",
+      "role": "patient",
+      "preferredLanguage": "en",
+      "phone": "+91 98220 44103",
+      "village": "Indapur, Pune",
+      "assistedMode": false,
+      "consentGiven": true,
+      "createdAt": "2026-12-21T10:39:20.041Z"
+    },
+    {
+      "id": "doc_mehta",
+      "name": "Dr. Ananya Mehta",
+      "email": "doctor@cardioguard.ai",
+      "passwordHash": "$2a$10$iBIqUgq.ibeoqzxqXeh3Nuq9IYOCPx1Oj6EZYOvYy2iv91uKVsA0C",
+      "role": "cardiologist",
+      "preferredLanguage": "en",
+      "phone": "+91 98500 11220",
+      "specialization": "Interventional Cardiologist (MD, DM)",
+      "hospital": "Sahyadri Rural-Connected Heart Centre, Pune",
+      "consentGiven": true,
+      "createdAt": "2026-12-21T10:39:20.041Z"
+    },
+    {
+      "id": "doc_kulkarni",
+      "name": "Dr. Rajesh Kulkarni",
+      "email": "kulkarni@cardioguard.ai",
+      "passwordHash": "$2a$10$iBIqUgq.ibeoqzxqXeh3Nuq9IYOCPx1Oj6EZYOvYy2iv91uKVsA0C",
+      "role": "cardiologist",
+      "preferredLanguage": "mr",
+      "phone": "+91 98500 11221",
+      "specialization": "Preventive Cardiologist (MD)",
+      "hospital": "District Heart Care Wing, Satara",
+      "consentGiven": true,
+      "createdAt": "2026-12-21T10:39:20.041Z"
+    },
+    {
+      "id": "adm_joshi",
+      "name": "Vikram Joshi",
+      "email": "admin@cardioguard.ai",
+      "passwordHash": "$2a$10$iBIqUgq.ibeoqzxqXeh3Nuq9IYOCPx1Oj6EZYOvYy2iv91uKVsA0C",
+      "role": "admin",
+      "preferredLanguage": "en",
+      "phone": "+91 98500 99001",
+      "hospital": "Sahyadri Rural-Connected Heart Centre, Pune",
+      "consentGiven": true,
+      "createdAt": "2026-12-21T10:39:20.041Z"
+    }
+  ],
+  "profiles": [
+    {
+      "userId": "pat_ramesh",
+      "age": 56,
+      "sex": "male",
+      "heightCm": 168,
+      "weightKg": 76,
+      "bmi": {
+        "value": 26.9,
+        "source": "patient-entered",
+        "date": "2026-12-09"
+      },
+      "bloodGroup": "B+",
+      "systolicBP": {
+        "value": 146,
+        "source": "doctor-verified",
+        "date": "2026-12-11",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "diastolicBP": {
+        "value": 92,
+        "source": "doctor-verified",
+        "date": "2026-12-11",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "heartRate": {
+        "value": 82,
+        "source": "ocr-extracted",
+        "date": "2026-12-01",
+        "confidence": 0.88
+      },
+      "cholesterol": {
+        "value": 224,
+        "source": "ocr-extracted",
+        "date": "2026-12-01",
+        "confidence": 0.91
+      },
+      "hdl": {
+        "value": 41,
+        "source": "ocr-extracted",
+        "date": "2026-12-01",
+        "confidence": 0.68
+      },
+      "ldl": {
+        "value": 148,
+        "source": "ocr-extracted",
+        "date": "2026-12-01",
+        "confidence": 0.86
+      },
+      "fastingGlucose": {
+        "value": 132,
+        "source": "patient-entered",
+        "date": "2026-11-16"
+      },
+      "smoking": "current",
+      "diabetes": true,
+      "hypertension": true,
+      "knownCVD": false,
+      "physicalActivity": "low",
+      "dietType": "Vegetarian — high salt snacks reported",
+      "allergies": [
+        "Penicillin"
+      ],
+      "conditions": [
+        "High Blood Pressure",
+        "Type 2 Diabetes"
+      ],
+      "familyHistory": [
+        "Father had heart attack at age 60"
+      ],
+      "currentSymptoms": [
+        "Mild fatigue on climbing stairs"
+      ],
+      "emergencyContact": {
+        "name": "Savita Patil",
+        "phone": "+91 98220 44199",
+        "relation": "Spouse"
+      },
+      "ashaWorker": {
+        "name": "Meera Kale (ASHA)",
+        "phone": "+91 97650 11022",
+        "consent": true
+      }
+    },
+    {
+      "userId": "pat_sunita",
+      "age": 62,
+      "sex": "female",
+      "heightCm": 155,
+      "weightKg": 64,
+      "bmi": {
+        "value": 26.6,
+        "source": "patient-entered",
+        "date": "2026-11-26"
+      },
+      "bloodGroup": "O+",
+      "systolicBP": {
+        "value": 154,
+        "source": "patient-entered",
+        "date": "2026-12-17"
+      },
+      "diastolicBP": {
+        "value": 94,
+        "source": "patient-entered",
+        "date": "2026-12-17"
+      },
+      "heartRate": {
+        "value": 88,
+        "source": "ocr-extracted",
+        "date": "2026-11-11",
+        "confidence": 0.84
+      },
+      "cholesterol": {
+        "value": 242,
+        "source": "ocr-extracted",
+        "date": "2026-05-25",
+        "confidence": 0.82
+      },
+      "hdl": {
+        "value": 46,
+        "source": "ocr-extracted",
+        "date": "2026-05-25",
+        "confidence": 0.79
+      },
+      "ldl": {
+        "value": 162,
+        "source": "ocr-extracted",
+        "date": "2026-05-25",
+        "confidence": 0.81
+      },
+      "fastingGlucose": {
+        "value": 112,
+        "source": "patient-entered",
+        "date": "2026-12-06"
+      },
+      "smoking": "never",
+      "diabetes": false,
+      "hypertension": true,
+      "knownCVD": false,
+      "physicalActivity": "low",
+      "dietType": "Mixed",
+      "allergies": [
+        "None reported"
+      ],
+      "conditions": [
+        "Hypertension"
+      ],
+      "familyHistory": [
+        "Mother had stroke at age 68"
+      ],
+      "currentSymptoms": [
+        "Occasional dizziness"
+      ],
+      "emergencyContact": {
+        "name": "Prakash Deshmukh",
+        "phone": "+91 98220 44888",
+        "relation": "Son"
+      },
+      "ashaWorker": {
+        "name": "Lata Pawar (ASHA)",
+        "phone": "+91 97650 22033",
+        "consent": true
+      }
+    },
+    {
+      "userId": "pat_imran",
+      "age": 44,
+      "sex": "male",
+      "heightCm": 174,
+      "weightKg": 71,
+      "bmi": {
+        "value": 23.4,
+        "source": "doctor-verified",
+        "date": "2026-12-13",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "bloodGroup": "A+",
+      "systolicBP": {
+        "value": 126,
+        "source": "doctor-verified",
+        "date": "2026-12-13",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "diastolicBP": {
+        "value": 82,
+        "source": "doctor-verified",
+        "date": "2026-12-13",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "heartRate": {
+        "value": 72,
+        "source": "doctor-verified",
+        "date": "2026-12-13",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "cholesterol": {
+        "value": 184,
+        "source": "doctor-verified",
+        "date": "2026-12-07",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "hdl": {
+        "value": 52,
+        "source": "doctor-verified",
+        "date": "2026-12-07",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "ldl": {
+        "value": 112,
+        "source": "doctor-verified",
+        "date": "2026-12-07",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "fastingGlucose": {
+        "value": 94,
+        "source": "doctor-verified",
+        "date": "2026-12-07",
+        "verifiedBy": "Dr. Ananya Mehta"
+      },
+      "smoking": "former",
+      "diabetes": false,
+      "hypertension": false,
+      "knownCVD": false,
+      "physicalActivity": "active",
+      "dietType": "Balanced home meals",
+      "allergies": [
+        "None reported"
+      ],
+      "conditions": [],
+      "familyHistory": [],
+      "currentSymptoms": [],
+      "emergencyContact": {
+        "name": "Amina Shaikh",
+        "phone": "+91 98220 44777",
+        "relation": "Spouse"
+      },
+      "ashaWorker": {
+        "name": "",
+        "phone": "",
+        "consent": false
+      }
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_1",
+      "patientId": "pat_ramesh",
+      "title": "12-Lead Resting ECG Report",
+      "category": "ECG",
+      "reportDate": "2026-12-01",
+      "fileName": "ramesh_ecg_2026.pdf",
+      "fileUrl": null,
+      "mimeType": "application/pdf",
+      "ocrStatus": "doctor-verified",
+      "sharedWithDoctor": true,
+      "verifiedByDoctor": "Dr. Ananya Mehta",
+      "notes": "Normal sinus rhythm, mild left ventricular strain — follow up in 4 weeks.",
+      "extractedValues": [
+        {
+          "field": "heartRate",
+          "label": "Heart Rate",
+          "value": 82,
+          "unit": "bpm",
+          "confidence": 0.94,
+          "source": "doctor-verified",
+          "unclear": false
+        },
+        {
+          "field": "qtc",
+          "label": "QTc Interval",
+          "value": 422,
+          "unit": "ms",
+          "confidence": 0.91,
+          "source": "doctor-verified",
+          "unclear": false
+        },
+        {
+          "field": "rhythm",
+          "label": "Rhythm",
+          "value": "Normal Sinus Rhythm",
+          "unit": "",
+          "confidence": 0.92,
+          "source": "doctor-verified",
+          "unclear": false
+        }
+      ],
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": "rep_2",
+      "patientId": "pat_ramesh",
+      "title": "Lipid Profile & Blood Sugar Panel",
+      "category": "Cholesterol",
+      "reportDate": "2026-12-01",
+      "fileName": "ramesh_lipid_panel.png",
+      "fileUrl": null,
+      "mimeType": "image/png",
+      "ocrStatus": "extracted",
+      "sharedWithDoctor": true,
+      "verifiedByDoctor": null,
+      "notes": "Uploaded from rural PHC lab scan. HDL value slightly faint — verify before clinical action.",
+      "extractedValues": [
+        {
+          "field": "cholesterol",
+          "label": "Total Cholesterol",
+          "value": 224,
+          "unit": "mg/dL",
+          "confidence": 0.91,
+          "source": "ocr-extracted",
+          "unclear": false
+        },
+        {
+          "field": "ldl",
+          "label": "LDL Cholesterol",
+          "value": 148,
+          "unit": "mg/dL",
+          "confidence": 0.86,
+          "source": "ocr-extracted",
+          "unclear": false
+        },
+        {
+          "field": "hdl",
+          "label": "HDL Cholesterol",
+          "value": 41,
+          "unit": "mg/dL",
+          "confidence": 0.68,
+          "source": "ocr-extracted",
+          "unclear": true
+        },
+        {
+          "field": "fastingGlucose",
+          "label": "Fasting Blood Sugar",
+          "value": 132,
+          "unit": "mg/dL",
+          "confidence": 0.89,
+          "source": "ocr-extracted",
+          "unclear": false
+        }
+      ],
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": "rep_3",
+      "patientId": "pat_sunita",
+      "title": "Previous Lipid Profile (Satara Lab)",
+      "category": "Cholesterol",
+      "reportDate": "2026-05-25",
+      "fileName": "sunita_lipid_old.pdf",
+      "fileUrl": null,
+      "mimeType": "application/pdf",
+      "ocrStatus": "extracted",
+      "sharedWithDoctor": true,
+      "verifiedByDoctor": null,
+      "notes": "Older than 6 months — repeat lipid test recommended.",
+      "extractedValues": [
+        {
+          "field": "cholesterol",
+          "label": "Total Cholesterol",
+          "value": 242,
+          "unit": "mg/dL",
+          "confidence": 0.82,
+          "source": "ocr-extracted",
+          "unclear": false
+        },
+        {
+          "field": "ldl",
+          "label": "LDL Cholesterol",
+          "value": 162,
+          "unit": "mg/dL",
+          "confidence": 0.81,
+          "source": "ocr-extracted",
+          "unclear": false
+        }
+      ],
+      "createdAt": "2026-05-25"
+    }
+  ],
+  "riskAssessments": [
+    {
+      "id": "ra_1",
+      "patientId": "pat_ramesh",
+      "type": "preliminary-uci",
+      "variant": "uci-demo",
+      "score": 89,
+      "category": "High",
+      "factors": [
+        {
+          "factor": "Smoking / Tobacco",
+          "value": "Current",
+          "impact": 0.9,
+          "direction": "increases",
+          "explanation": "Active tobacco use damages blood vessels and raises heart attack risk."
+        },
+        {
+          "factor": "Diabetes / Fasting Sugar",
+          "value": "Yes (132 mg/dL)",
+          "impact": 0.78,
+          "direction": "increases",
+          "explanation": "Elevated blood sugar or diabetes significantly adds to heart-disease risk."
+        },
+        {
+          "factor": "Systolic Blood Pressure",
+          "value": "146 mmHg",
+          "impact": 0.72,
+          "direction": "increases",
+          "explanation": "Elevated systolic BP places extra strain on arteries and the heart."
+        },
+        {
+          "factor": "Age",
+          "value": "56 yrs",
+          "impact": 0.49,
+          "direction": "increases",
+          "explanation": "Age 55+ increases baseline cardiovascular screening priority."
+        },
+        {
+          "factor": "Family History",
+          "value": "Yes",
+          "impact": 0.45,
+          "direction": "increases",
+          "explanation": "A family history of heart disease makes regular check-ups more important."
+        },
+        {
+          "factor": "Total Cholesterol",
+          "value": "224 mg/dL",
+          "impact": 0.42,
+          "direction": "increases",
+          "explanation": "Higher cholesterol can contribute to plaque build-up in blood vessels."
+        },
+        {
+          "factor": "Physical Activity",
+          "value": "Low / Sedentary",
+          "impact": 0.3,
+          "direction": "increases",
+          "explanation": "Regular doctor-approved walking or activity supports heart health."
+        },
+        {
+          "factor": "Biological Sex",
+          "value": "Male",
+          "impact": 0.2,
+          "direction": "increases",
+          "explanation": "Statistical baseline in UCI prototype dataset is slightly higher for males."
+        },
+        {
+          "factor": "Resting Heart Rate",
+          "value": "82 bpm",
+          "impact": -0.1,
+          "direction": "decreases",
+          "explanation": "Resting heart rate is within a typical range."
+        }
+      ],
+      "inputs": {
+        "age": 56,
+        "sex": "male",
+        "systolicBP": 146,
+        "cholesterol": 224,
+        "fastingGlucose": 132,
+        "heartRate": 82,
+        "smoking": "current",
+        "diabetes": true,
+        "familyHistory": true,
+        "physicalActivity": "low",
+        "chestPainType": "none"
+      },
+      "missingFields": [],
+      "unverifiedFields": [
+        "cholesterol (ocr-extracted)",
+        "fastingGlucose (patient-entered)",
+        "heartRate (ocr-extracted)"
+      ],
+      "outdatedFields": [],
+      "warnings": [
+        "Preliminary AI demonstration model inspired by the UCI Heart Disease dataset — NOT a confirmed medical diagnosis.",
+        "The UCI dataset is small, not specific to India, and reflects presence of disease rather than future 10-year risk.",
+        "Some values are unverified by a doctor: cholesterol (ocr-extracted), fastingGlucose (patient-entered), heartRate (ocr-extracted)."
+      ],
+      "recommendation": "Book an early cardiologist consultation and share verified ECG/blood test reports.",
+      "reviewStatus": "pending",
+      "doctorNotes": "",
+      "reviewedBy": null,
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "ra_2",
+      "patientId": "pat_sunita",
+      "type": "preliminary-uci",
+      "variant": "uci-demo",
+      "score": 72,
+      "category": "High",
+      "factors": [
+        {
+          "factor": "Total Cholesterol",
+          "value": "242 mg/dL",
+          "impact": 0.85,
+          "direction": "increases",
+          "explanation": "Higher cholesterol can contribute to plaque build-up in blood vessels."
+        },
+        {
+          "factor": "Age",
+          "value": "62 yrs",
+          "impact": 0.77,
+          "direction": "increases",
+          "explanation": "Age 55+ increases baseline cardiovascular screening priority."
+        },
+        {
+          "factor": "Systolic Blood Pressure",
+          "value": "154 mmHg",
+          "impact": 0.72,
+          "direction": "increases",
+          "explanation": "Elevated systolic BP places extra strain on arteries and the heart."
+        },
+        {
+          "factor": "Family History",
+          "value": "Yes",
+          "impact": 0.45,
+          "direction": "increases",
+          "explanation": "A family history of heart disease makes regular check-ups more important."
+        },
+        {
+          "factor": "Physical Activity",
+          "value": "Low / Sedentary",
+          "impact": 0.3,
+          "direction": "increases",
+          "explanation": "Regular doctor-approved walking or activity supports heart health."
+        },
+        {
+          "factor": "Fasting Blood Sugar",
+          "value": "112 mg/dL",
+          "impact": 0.22,
+          "direction": "increases",
+          "explanation": "Borderline sugar level worth discussing with your doctor."
+        },
+        {
+          "factor": "Smoking / Tobacco",
+          "value": "Never",
+          "impact": -0.15,
+          "direction": "decreases",
+          "explanation": "Avoiding tobacco protects your blood vessels."
+        },
+        {
+          "factor": "Resting Heart Rate",
+          "value": "88 bpm",
+          "impact": -0.1,
+          "direction": "decreases",
+          "explanation": "Resting heart rate is within a typical range."
+        }
+      ],
+      "inputs": {
+        "age": 62,
+        "sex": "female",
+        "systolicBP": 154,
+        "cholesterol": 242,
+        "fastingGlucose": 112,
+        "heartRate": 88,
+        "smoking": "never",
+        "diabetes": false,
+        "familyHistory": true,
+        "physicalActivity": "low",
+        "chestPainType": "none"
+      },
+      "missingFields": [],
+      "unverifiedFields": [
+        "systolicBP (patient-entered)",
+        "diastolicBP (patient-entered)",
+        "cholesterol (ocr-extracted)",
+        "fastingGlucose (patient-entered)",
+        "heartRate (ocr-extracted)"
+      ],
+      "outdatedFields": [
+        "cholesterol (2026-05-25)"
+      ],
+      "warnings": [
+        "Preliminary AI demonstration model inspired by the UCI Heart Disease dataset — NOT a confirmed medical diagnosis.",
+        "The UCI dataset is small, not specific to India, and reflects presence of disease rather than future 10-year risk.",
+        "Some values are unverified by a doctor: systolicBP (patient-entered), diastolicBP (patient-entered), cholesterol (ocr-extracted), fastingGlucose (patient-entered), heartRate (ocr-extracted)."
+      ],
+      "recommendation": "Book an early cardiologist consultation and share verified ECG/blood test reports.",
+      "reviewStatus": "pending",
+      "doctorNotes": "",
+      "reviewedBy": null,
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "ra_3",
+      "patientId": "pat_imran",
+      "type": "preliminary-uci",
+      "variant": "uci-demo",
+      "score": 6,
+      "category": "Low",
+      "factors": [
+        {
+          "factor": "Systolic Blood Pressure",
+          "value": "126 mmHg",
+          "impact": -0.25,
+          "direction": "decreases",
+          "explanation": "Blood pressure is near the target range."
+        },
+        {
+          "factor": "Physical Activity",
+          "value": "Active",
+          "impact": -0.25,
+          "direction": "decreases",
+          "explanation": "Regular physical activity supports blood pressure and heart health."
+        },
+        {
+          "factor": "Smoking / Tobacco",
+          "value": "Former",
+          "impact": 0.22,
+          "direction": "increases",
+          "explanation": "Quitting greatly helps; previous smoking still carries a small residual risk."
+        },
+        {
+          "factor": "Total Cholesterol",
+          "value": "184 mg/dL",
+          "impact": -0.2,
+          "direction": "decreases",
+          "explanation": "Cholesterol level is within desirable range."
+        },
+        {
+          "factor": "Biological Sex",
+          "value": "Male",
+          "impact": 0.2,
+          "direction": "increases",
+          "explanation": "Statistical baseline in UCI prototype dataset is slightly higher for males."
+        },
+        {
+          "factor": "Fasting Blood Sugar",
+          "value": "94 mg/dL",
+          "impact": -0.18,
+          "direction": "decreases",
+          "explanation": "Fasting sugar is in the normal range."
+        },
+        {
+          "factor": "Resting Heart Rate",
+          "value": "72 bpm",
+          "impact": -0.1,
+          "direction": "decreases",
+          "explanation": "Resting heart rate is within a typical range."
+        },
+        {
+          "factor": "Age",
+          "value": "44 yrs",
+          "impact": -0.04,
+          "direction": "decreases",
+          "explanation": "Younger age reduces baseline risk contribution."
+        }
+      ],
+      "inputs": {
+        "age": 44,
+        "sex": "male",
+        "systolicBP": 126,
+        "cholesterol": 184,
+        "fastingGlucose": 94,
+        "heartRate": 72,
+        "smoking": "former",
+        "diabetes": false,
+        "familyHistory": false,
+        "physicalActivity": "active",
+        "chestPainType": "none"
+      },
+      "missingFields": [],
+      "unverifiedFields": [],
+      "outdatedFields": [],
+      "warnings": [
+        "Preliminary AI demonstration model inspired by the UCI Heart Disease dataset — NOT a confirmed medical diagnosis.",
+        "The UCI dataset is small, not specific to India, and reflects presence of disease rather than future 10-year risk."
+      ],
+      "recommendation": "Continue healthy habits and routine preventive check-ups as recommended by your doctor.",
+      "reviewStatus": "approved",
+      "doctorNotes": "Low preliminary risk. Maintain active lifestyle and annual lipid check.",
+      "reviewedBy": "Dr. Ananya Mehta",
+      "reviewedAt": "2026-12-14",
+      "createdAt": "2026-12-13"
+    }
+  ],
+  "whoAssessments": [
+    {
+      "id": "who_1",
+      "patientId": "pat_ramesh",
+      "type": "who-south-asia-10yr",
+      "variant": "lab",
+      "eligible": true,
+      "eligibleWarnings": [],
+      "percent": 44.5,
+      "improvedPercent": 20,
+      "potentialReduction": 24.5,
+      "category": "Very High",
+      "riskRange": "≥30%",
+      "bandColor": "rose",
+      "inputs": {
+        "age": 56,
+        "sex": "male",
+        "smoking": "current",
+        "systolicBP": 146,
+        "cholesterolMgDl": 224,
+        "cholesterolMmolL": 5.79,
+        "diabetes": true,
+        "bmi": null,
+        "knownCVD": false,
+        "mode": "lab"
+      },
+      "modifiableFactors": [
+        {
+          "factor": "Stop Tobacco / Smoking",
+          "current": "Current smoker",
+          "target": "Smoke-free",
+          "impact": "High impact — one of the single biggest ways to lower 10-year risk."
+        },
+        {
+          "factor": "Lower Systolic Blood Pressure",
+          "current": "146 mmHg",
+          "target": "120–129 mmHg (as advised by doctor)",
+          "impact": "Reducing salt, regular walking, and prescribed BP medicine help protect arteries."
+        },
+        {
+          "factor": "Improve Cholesterol Profile",
+          "current": "224 mg/dL (5.8 mmol/L)",
+          "target": "<190 mg/dL (<5.0 mmol/L)",
+          "impact": "Limiting deep-fried/trans fats and following doctor-guided nutrition/therapy lowers risk."
+        },
+        {
+          "factor": "Blood Sugar Control",
+          "current": "Diabetes reported",
+          "target": "Doctor-targeted HbA1c & fasting glucose",
+          "impact": "Consistent diet, activity, and medication reduce long-term vessel damage."
+        }
+      ],
+      "missingFields": [],
+      "unverifiedFields": [
+        "cholesterol (ocr-extracted)",
+        "bmi (patient-entered)"
+      ],
+      "outdatedFields": [],
+      "limitations": [
+        "Prototype estimate based on WHO South Asia risk chart structure — MUST be verified against the official WHO chart and clinically validated before real-world use.",
+        "Applies only to people aged 40–74 without known heart disease or stroke.",
+        "Gives a population-based 10-year estimate and CANNOT tell whether or when an individual will have a heart attack or stroke.",
+        "A cardiologist should review this result before making any medical or medication decision."
+      ],
+      "emergencyNote": "Anyone with chest pain, breathlessness, or other warning symptoms should call 108 or seek emergency care immediately, without waiting for a result.",
+      "reviewStatus": "pending",
+      "doctorNotes": "",
+      "createdAt": "2026-12-17"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "med_1",
+      "patientId": "pat_ramesh",
+      "name": "Telmisartan 40 mg (Sample Rx)",
+      "dosage": "1 Tablet",
+      "frequency": "Once Daily",
+      "times": [
+        "08:00"
+      ],
+      "foodTiming": "After Breakfast",
+      "prescribedBy": "Dr. Ananya Mehta",
+      "active": true,
+      "notes": "Blood pressure control — never stop without doctor advice."
+    },
+    {
+      "id": "med_2",
+      "patientId": "pat_ramesh",
+      "name": "Atorvastatin 10 mg (Sample Rx)",
+      "dosage": "1 Tablet",
+      "frequency": "Once Daily",
+      "times": [
+        "21:00"
+      ],
+      "foodTiming": "After Dinner",
+      "prescribedBy": "Dr. Ananya Mehta",
+      "active": true,
+      "notes": "Cholesterol management."
+    },
+    {
+      "id": "med_3",
+      "patientId": "pat_ramesh",
+      "name": "Metformin 500 mg (Sample Rx)",
+      "dosage": "1 Tablet",
+      "frequency": "Twice Daily",
+      "times": [
+        "08:30",
+        "20:30"
+      ],
+      "foodTiming": "With Meals",
+      "prescribedBy": "Dr. Ananya Mehta",
+      "active": true,
+      "notes": "Sugar control."
+    },
+    {
+      "id": "med_4",
+      "patientId": "pat_sunita",
+      "name": "Amlodipine 5 mg (Sample Rx)",
+      "dosage": "1 Tablet",
+      "frequency": "Once Daily",
+      "times": [
+        "08:00"
+      ],
+      "foodTiming": "After Breakfast",
+      "prescribedBy": "Dr. Rajesh Kulkarni",
+      "active": true,
+      "notes": "Take at the same time every morning."
+    }
+  ],
+  "medicineLogs": [
+    {
+      "id": "ml_mxx5kqfy_3azvf",
+      "patientId": "pat_ramesh",
+      "medicineId": "med_1",
+      "medicineName": "Telmisartan 40 mg (Sample Rx)",
+      "date": "2026-12-21",
+      "time": "08:00",
+      "status": "taken",
+      "loggedAt": "2026-12-21T10:49:36.478Z"
+    },
+    {
+      "id": "ml_mxx5kk5p_tjofp",
+      "patientId": "pat_ramesh",
+      "medicineId": "med_3",
+      "medicineName": "Metformin 500 mg (Sample Rx)",
+      "date": "2026-12-21",
+      "time": "08:30",
+      "status": "missed",
+      "loggedAt": "2026-12-21T10:49:28.333Z"
+    },
+    {
+      "id": "ml_1",
+      "patientId": "pat_ramesh",
+      "medicineId": "med_1",
+      "medicineName": "Telmisartan 40 mg",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "status": "taken"
+    },
+    {
+      "id": "ml_2",
+      "patientId": "pat_ramesh",
+      "medicineId": "med_2",
+      "medicineName": "Atorvastatin 10 mg",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "status": "missed"
+    },
+    {
+      "id": "ml_3",
+      "patientId": "pat_ramesh",
+      "medicineId": "med_1",
+      "medicineName": "Telmisartan 40 mg",
+      "date": "2026-12-20",
+      "time": "08:00",
+      "status": "taken"
+    },
+    {
+      "id": "ml_4",
+      "patientId": "pat_ramesh",
+      "medicineId": "med_2",
+      "medicineName": "Atorvastatin 10 mg",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "status": "taken"
+    },
+    {
+      "id": "ml_5",
+      "patientId": "pat_sunita",
+      "medicineId": "med_4",
+      "medicineName": "Amlodipine 5 mg",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "status": "missed"
+    },
+    {
+      "id": "ml_6",
+      "patientId": "pat_sunita",
+      "medicineId": "med_4",
+      "medicineName": "Amlodipine 5 mg",
+      "date": "2026-12-20",
+      "time": "08:00",
+      "status": "missed"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appt_1",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "date": "2026-12-22",
+      "time": "10:30",
+      "type": "ECG Check",
+      "requiredEquipment": "ECG",
+      "status": "confirmed",
+      "reason": "Scheduled follow-up ECG & BP review",
+      "notes": "Bring previous paper reports if any.",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "appt_2",
+      "patientId": "pat_sunita",
+      "doctorId": "doc_mehta",
+      "date": "2026-12-22",
+      "time": "11:30",
+      "type": "ECG Check",
+      "requiredEquipment": "ECG",
+      "status": "confirmed",
+      "reason": "Routine cardiac rhythm screening (travelling from Khed)",
+      "notes": "Rural patient — inform before departure if machine unavailable!",
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "appt_3",
+      "patientId": "pat_imran",
+      "doctorId": "doc_kulkarni",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "type": "Echo Test",
+      "requiredEquipment": "Echo",
+      "status": "pending",
+      "reason": "Preventive baseline echocardiogram",
+      "notes": "",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": "appt_4",
+      "patientId": "pat_sunita",
+      "doctorId": "doc_kulkarni",
+      "date": "2026-12-07",
+      "time": "11:00",
+      "type": "Follow-up",
+      "requiredEquipment": "",
+      "status": "missed",
+      "reason": "Blood pressure check-up",
+      "notes": "Missed due to transport issue.",
+      "createdAt": "2026-11-30"
+    }
+  ],
+  "doctorSlots": [
+    {
+      "id": "slot_1",
+      "doctorId": "doc_mehta",
+      "date": "2026-12-22",
+      "slots": [
+        "09:30",
+        "10:30",
+        "11:30",
+        "15:00"
+      ]
+    },
+    {
+      "id": "slot_2",
+      "doctorId": "doc_mehta",
+      "date": "2026-12-23",
+      "slots": [
+        "09:30",
+        "11:00",
+        "14:30",
+        "16:00"
+      ]
+    },
+    {
+      "id": "slot_3",
+      "doctorId": "doc_kulkarni",
+      "date": "2026-12-22",
+      "slots": [
+        "10:00",
+        "11:30",
+        "15:30"
+      ]
+    },
+    {
+      "id": "slot_4",
+      "doctorId": "doc_kulkarni",
+      "date": "2026-12-24",
+      "slots": [
+        "09:00",
+        "12:00",
+        "16:00"
+      ]
+    }
+  ],
+  "checkups": [
+    {
+      "id": "chk_1",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "title": "HbA1c & Lipid Profile Repeat",
+      "dueDate": "2026-12-31",
+      "status": "upcoming",
+      "notes": "Fasting 10–12 hours prior to blood sample."
+    },
+    {
+      "id": "chk_2",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "title": "ECG Rhythm Verification",
+      "dueDate": "2026-12-19",
+      "status": "overdue",
+      "notes": "Compare with previous ECG dated 20 days ago."
+    },
+    {
+      "id": "chk_3",
+      "patientId": "pat_sunita",
+      "doctorId": "doc_kulkarni",
+      "title": "Repeat Cholesterol Panel",
+      "dueDate": "2026-11-21",
+      "status": "overdue",
+      "notes": "Last cholesterol test is over 6 months old."
+    },
+    {
+      "id": "chk_4",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "title": "Baseline Consultation",
+      "dueDate": "2026-12-01",
+      "status": "completed",
+      "notes": "Medication started; lifestyle plan discussed."
+    }
+  ],
+  "progressLogs": [
+    {
+      "id": "pl_1",
+      "patientId": "pat_ramesh",
+      "date": "2026-10-22",
+      "systolicBP": 158,
+      "diastolicBP": 98,
+      "cholesterol": 240,
+      "heartRate": 88,
+      "weightKg": 78,
+      "symptomNote": "Mild tiredness in evening",
+      "doctorObservation": "Initiated BP & lipid care plan"
+    },
+    {
+      "id": "pl_2",
+      "patientId": "pat_ramesh",
+      "date": "2026-11-11",
+      "systolicBP": 152,
+      "diastolicBP": 95,
+      "cholesterol": 232,
+      "heartRate": 85,
+      "weightKg": 77.2,
+      "symptomNote": "Walked 20 min daily",
+      "doctorObservation": "Gradual BP improvement noted"
+    },
+    {
+      "id": "pl_3",
+      "patientId": "pat_ramesh",
+      "date": "2026-12-01",
+      "systolicBP": 148,
+      "diastolicBP": 92,
+      "cholesterol": 224,
+      "heartRate": 82,
+      "weightKg": 76.5,
+      "symptomNote": "Reduced salt in meals",
+      "doctorObservation": "Continue current plan; verify HDL"
+    },
+    {
+      "id": "pl_4",
+      "patientId": "pat_ramesh",
+      "date": "2026-12-16",
+      "systolicBP": 146,
+      "diastolicBP": 92,
+      "cholesterol": 224,
+      "heartRate": 82,
+      "weightKg": 76,
+      "symptomNote": "Feeling steady; mild stair fatigue",
+      "doctorObservation": "Review at next ECG visit"
+    },
+    {
+      "id": "pl_5",
+      "patientId": "pat_sunita",
+      "date": "2026-12-02",
+      "systolicBP": 154,
+      "diastolicBP": 94,
+      "cholesterol": 242,
+      "heartRate": 88,
+      "weightKg": 64,
+      "symptomNote": "Occasional dizziness",
+      "doctorObservation": "Pending follow-up"
+    },
+    {
+      "id": "pl_6",
+      "patientId": "pat_imran",
+      "date": "2026-12-18",
+      "systolicBP": 126,
+      "diastolicBP": 82,
+      "cholesterol": 184,
+      "heartRate": 72,
+      "weightKg": 71,
+      "symptomNote": "Active and symptom-free",
+      "doctorObservation": "Stable baseline"
+    }
+  ],
+  "carePlans": [
+    {
+      "id": "cp_1",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "doctorName": "Dr. Ananya Mehta",
+      "title": "Blood Pressure, Diabetes & Heart Protection Care Plan",
+      "observations": "Patient shows steady progress on home salt reduction. Prioritize verifying OCR-extracted HDL value and tobacco cessation support.",
+      "dietGuidance": [
+        "Limit added salt to less than 1 teaspoon (5 g) per day; avoid papad, pickles, and packaged mixtures.",
+        "Prefer whole jowar/bajra/wheat bhakri, dals, seasonal leafy vegetables, and 1–2 fresh fruits daily.",
+        "Use minimal cooking oil and avoid repeated frying or trans fats."
+      ],
+      "exerciseGuidance": [
+        "Doctor-approved gentle walking: 25–30 minutes on 5 days/week (stop if breathless or chest feels heavy).",
+        "Include 5 minutes of slow warm-up and gentle stretching."
+      ],
+      "precautions": [
+        "Take morning BP tablet after breakfast every day — do not skip doses without asking your doctor.",
+        "Keep a written BP log twice a week and bring it to your follow-up.",
+        "Call 108 immediately if you ever experience chest pain, cold sweating, or sudden breathlessness."
+      ],
+      "followUpDate": "2027-01-04",
+      "status": "active",
+      "updatedAt": "2026-12-11"
+    }
+  ],
+  "teachBackChecks": [
+    {
+      "id": "tb_1",
+      "patientId": "pat_sunita",
+      "carePlanId": "cp_1",
+      "language": "hi",
+      "answers": [
+        {
+          "question": "When should you take your morning BP medicine?",
+          "selected": "Only when feeling dizzy",
+          "correct": false
+        },
+        {
+          "question": "What should you do if you have chest pain?",
+          "selected": "Call 108 immediately",
+          "correct": true
+        },
+        {
+          "question": "Should you eat salty pickles daily?",
+          "selected": "Not sure",
+          "correct": false
+        }
+      ],
+      "correctCount": 1,
+      "totalCount": 3,
+      "missedCount": 2,
+      "needsReExplanation": true,
+      "checkedAt": "2026-12-19"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "senderRole": "cardiologist",
+      "senderName": "Dr. Ananya Mehta",
+      "text": "Namaskar Ramesh ji. Please confirm your lipid profile HDL value from your paper slip, and bring your BP log to your upcoming ECG visit.",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "msg_2",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "senderRole": "patient",
+      "senderName": "Ramesh Patil",
+      "text": "Thank you Doctor. I will bring the original slip tomorrow. Should I come fasting?",
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "msg_3",
+      "patientId": "pat_ramesh",
+      "doctorId": "doc_mehta",
+      "senderRole": "cardiologist",
+      "senderName": "Dr. Ananya Mehta",
+      "text": "ECG does not require fasting. Eat your normal light breakfast and take your morning BP tablet as scheduled.",
+      "createdAt": "2026-12-20"
+    }
+  ],
+  "issues": [
+    {
+      "id": "iss_1",
+      "ticketCode": "CG-TKT-1042",
+      "reportedBy": "doc_mehta",
+      "reportedByName": "Dr. Ananya Mehta",
+      "equipmentId": "eq_ecg_1",
+      "equipmentName": "ECG Machine #1 (GE MAC 2000)",
+      "category": "ECG Machine Failure",
+      "aiCategory": "ECG Machine Failure",
+      "priority": "Critical",
+      "aiSuggestedPriority": "Critical",
+      "description": "ECG Machine #1 stopped printing traces and shows Lead II sensor error — down for morning OPD appointments.",
+      "status": "in-progress",
+      "assignedTo": "Biomedical Team A (Eng. Suresh)",
+      "resolutionNotes": "Replacement lead cable ordered; ETA 36 hours.",
+      "repeatCount": 2,
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": "iss_2",
+      "ticketCode": "CG-TKT-1039",
+      "reportedBy": "doc_kulkarni",
+      "reportedByName": "Dr. Rajesh Kulkarni",
+      "equipmentId": "eq_mon_1",
+      "equipmentName": "Multi-Para Cardiac Monitor Bay #1",
+      "category": "Medical Equipment Malfunction",
+      "aiCategory": "Medical Equipment Malfunction",
+      "priority": "Medium",
+      "aiSuggestedPriority": "Medium",
+      "description": "NIBP cuff reading fluctuating intermittently on bay monitor #1.",
+      "status": "pending",
+      "assignedTo": "Unassigned",
+      "resolutionNotes": "",
+      "repeatCount": 1,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "iss_3",
+      "ticketCode": "CG-TKT-1031",
+      "reportedBy": "doc_mehta",
+      "reportedByName": "Dr. Ananya Mehta",
+      "equipmentId": "eq_echo_1",
+      "equipmentName": "Echo Scanner #1 (Philips HD11)",
+      "category": "Hospital Software / System Error",
+      "aiCategory": "Hospital Software / System Error",
+      "priority": "Low",
+      "aiSuggestedPriority": "Low",
+      "description": "Echo DICOM export portal slowed down briefly during afternoon sync.",
+      "status": "resolved",
+      "assignedTo": "Hospital IT Desk",
+      "resolutionNotes": "Restarted export queue and cleared cache.",
+      "repeatCount": 1,
+      "createdAt": "2026-12-09"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq_ecg_1",
+      "name": "ECG Machine #1 (GE MAC 2000)",
+      "type": "ECG",
+      "location": "OPD Cardiology Wing — Room 102",
+      "status": "down",
+      "lastServiced": "2026-09-22"
+    },
+    {
+      "id": "eq_echo_1",
+      "name": "Echo Scanner #1 (Philips HD11)",
+      "type": "Echo",
+      "location": "Cardiac Imaging — Room 204",
+      "status": "operational",
+      "lastServiced": "2026-12-01"
+    },
+    {
+      "id": "eq_ecg_2",
+      "name": "Backup Portable ECG #2",
+      "type": "ECG",
+      "location": "Rural Outreach Mobile Unit",
+      "status": "operational",
+      "lastServiced": "2026-12-09"
+    },
+    {
+      "id": "eq_mon_1",
+      "name": "Multi-Para Cardiac Monitor Bay #1",
+      "type": "Monitor",
+      "location": "Observation Bay #1",
+      "status": "maintenance",
+      "lastServiced": "2026-08-03"
+    }
+  ],
+  "careLinkAlerts": [
+    {
+      "id": "cl_mxx57isy_ld47q",
+      "issueId": "iss_1",
+      "ticketCode": "CG-TKT-1042",
+      "equipmentId": "eq_ecg_1",
+      "equipmentName": "ECG Machine #1 (GE MAC 2000)",
+      "equipmentType": "ECG",
+      "appointmentId": "appt_2",
+      "patientId": "pat_sunita",
+      "patientAlias": "Sunita (Khed, Satara)",
+      "doctorId": "doc_mehta",
+      "doctorName": "Dr. Ananya Mehta",
+      "appointmentDate": "2026-12-22",
+      "appointmentTime": "11:30",
+      "appointmentType": "ECG Check",
+      "suggestedSlot": "2026-12-24 at 11:30",
+      "alternateFacility": "District Rural Heart Centre — Unit B (12 km) / Backup ECG Machine #2",
+      "staffApproved": false,
+      "patientNotified": false,
+      "status": "awaiting-approval",
+      "createdAt": "2026-12-21T10:39:20.050Z"
+    },
+    {
+      "id": "cl_mxx57isy_4b13n",
+      "issueId": "iss_1",
+      "ticketCode": "CG-TKT-1042",
+      "equipmentId": "eq_ecg_1",
+      "equipmentName": "ECG Machine #1 (GE MAC 2000)",
+      "equipmentType": "ECG",
+      "appointmentId": "appt_1",
+      "patientId": "pat_ramesh",
+      "patientAlias": "Ramesh (Baramati, Pune (Rural))",
+      "doctorId": "doc_mehta",
+      "doctorName": "Dr. Ananya Mehta",
+      "appointmentDate": "2026-12-22",
+      "appointmentTime": "10:30",
+      "appointmentType": "ECG Check",
+      "suggestedSlot": "2026-12-24 at 10:30",
+      "alternateFacility": "District Rural Heart Centre — Unit B (12 km) / Backup ECG Machine #2",
+      "staffApproved": false,
+      "patientNotified": false,
+      "status": "awaiting-approval",
+      "createdAt": "2026-12-21T10:39:20.050Z"
+    }
+  ],
+  "caregivers": [
+    {
+      "id": "cg_1",
+      "patientId": "pat_ramesh",
+      "name": "Savita Patil",
+      "relation": "Spouse",
+      "phone": "+91 98220 44199",
+      "missedMedicineAlerts": true,
+      "appointmentAlerts": true,
+      "active": true,
+      "consentDate": "2026-12-03"
+    },
+    {
+      "id": "cg_2",
+      "patientId": "pat_ramesh",
+      "name": "Nikhil Patil",
+      "relation": "Son",
+      "phone": "+91 98220 44200",
+      "missedMedicineAlerts": false,
+      "appointmentAlerts": true,
+      "active": true,
+      "consentDate": "2026-12-11"
+    }
+  ],
+  "emergencyCards": [
+    {
+      "patientId": "pat_ramesh",
+      "active": true,
+      "token": "CG-HEART-PAT-RAMESH-8821",
+      "showMedicines": true,
+      "showAllergies": true,
+      "showConditions": true,
+      "showEmergencyContact": true,
+      "showLastECG": true,
+      "updatedAt": "2026-12-16"
+    }
+  ],
+  "schemeChecks": [
+    {
+      "patientId": "pat_ramesh",
+      "schemeId": "mjpjay-pmjay",
+      "checkedDocs": [
+        "aadhaar",
+        "ration_card",
+        "hospital_slip"
+      ],
+      "updatedAt": "2026-12-15"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_mxx5kk5p_p570z",
+      "userId": "pat_ramesh",
+      "type": "caregiver-sms-preview",
+      "title": "Caregiver Alert Sent to Savita Patil (Spouse)",
+      "message": "SMS/IVR Preview: \"Ramesh Patil marked Metformin 500 mg (Sample Rx) (08:30) as missed on 2026-12-21.\"",
+      "read": false,
+      "createdAt": "2026-12-21T10:49:28.333Z"
+    },
+    {
+      "id": "ntf_mxx57isy_tkw6b",
+      "userId": "doc_mehta",
+      "type": "carelink",
+      "title": "CareLink Alert: ECG Machine #1 (GE MAC 2000) down",
+      "message": "Impacts ECG Check on 2026-12-22 at 11:30. Review & approve patient reschedule.",
+      "read": false,
+      "createdAt": "2026-12-21T10:39:20.050Z"
+    },
+    {
+      "id": "ntf_mxx57isy_w2op2",
+      "userId": "doc_mehta",
+      "type": "carelink",
+      "title": "CareLink Alert: ECG Machine #1 (GE MAC 2000) down",
+      "message": "Impacts ECG Check on 2026-12-22 at 10:30. Review & approve patient reschedule.",
+      "read": false,
+      "createdAt": "2026-12-21T10:39:20.050Z"
+    },
+    {
+      "id": "ntf_pat_1",
+      "userId": "pat_ramesh",
+      "type": "carelink",
+      "title": "Action Pending: ECG Machine #1 Under Maintenance",
+      "message": "Hospital staff are reviewing your upcoming ECG Check appointment so you are notified before travelling.",
+      "read": false,
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": "ntf_pat_2",
+      "userId": "pat_ramesh",
+      "type": "medicine",
+      "title": "Evening Medicine Reminder",
+      "message": "Atorvastatin 10 mg — scheduled for 21:00 after dinner.",
+      "read": false,
+      "createdAt": "2026-12-21T10:39:20.051Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud_mxx5olz8_pmv8z",
+      "actorId": "doc_mehta",
+      "actorRole": "cardiologist",
+      "action": "DEMO_LOGIN",
+      "target": "cardiologist",
+      "timestamp": "2026-12-21T10:52:37.316Z"
+    },
+    {
+      "id": "aud_mxx5jeor_bg2xe",
+      "actorId": "pat_ramesh",
+      "actorRole": "patient",
+      "action": "DEMO_LOGIN",
+      "target": "patient",
+      "timestamp": "2026-12-21T10:48:34.587Z"
+    }
+  ]
+}
